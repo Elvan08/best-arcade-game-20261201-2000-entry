@@ -1,7 +1,8 @@
 # VOIDPULSE — Harvest the Static
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-ff5da2)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![competition](https://img.shields.io/badge/competition-best--arcade--game--20261201--2000-blue)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![make.fun bounty](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/Elvan08/best-arcade-game-20261201-2000-entry/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/Elvan08/best-arcade-game-20261201-2000-entry/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
 
 An original arcade game for the make.fun bounty
 [**Make the best arcade game**](https://make.fun/bounty/best-arcade-game-20261201-2000).
